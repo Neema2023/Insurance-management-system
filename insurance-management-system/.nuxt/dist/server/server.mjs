@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/Neema/Desktop/neemafinalproject/insurance-system/insurance-management-system/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
